@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { useInterest } from "./InterestProvider";
 
 const INVESTMENT_BANDS = [
-  "Under $100,000",
-  "$100,000 – $500,000",
-  "$500,000 – $2,000,000",
-  "$2,000,000+",
+  "Under ₹1 Cr",
+  "₹1 Cr – ₹5 Cr",
+  "₹5 Cr – ₹20 Cr",
+  "₹20 Cr+",
 ];
 
 export default function InterestModal() {

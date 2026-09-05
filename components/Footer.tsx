@@ -15,9 +15,9 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 text-xs leading-relaxed text-ink-muted">
-              123 Placeholder Avenue, Suite 400, Metropolis, ST 00000. This
-              website is a template and does not represent an actual
-              regulated entity.
+              123 Placeholder Marg, Bandra Kurla Complex, Mumbai, Maharashtra
+              400051. This website is a template and does not represent an
+              actual SEBI-registered entity.
             </p>
           </div>
 
@@ -33,7 +33,7 @@ export default function Footer() {
                 hello@abc-fundmanagement.example
               </a>
             </p>
-            <p className="mt-1.5">+1 (000) 000-0000 (placeholder)</p>
+            <p className="mt-1.5">+91 00000 00000 (placeholder)</p>
           </div>
         </div>
 
