@@ -1,43 +1,58 @@
+import Logo from "./Logo";
+
+const LINKS = [
+  { href: "#performance", label: "Performance" },
+  { href: "#approach", label: "Approach" },
+  { href: "#investors", label: "Investors" },
+  { href: "#faq", label: "Questions" },
+];
+
 export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-line bg-cream py-14">
-      <div className="mx-auto max-w-6xl px-6 sm:px-8">
-        <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
-          <div className="max-w-sm">
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-7 w-7 items-center justify-center rounded-sm bg-navy font-display text-xs text-cream">
-                AB
-              </span>
-              <span className="font-display text-sm tracking-wide text-navy">
-                ABC <span className="text-ink-muted">Fund Management</span>
-              </span>
-            </div>
-            <p className="mt-4 text-xs leading-relaxed text-ink-muted">
+    <footer className="border-t border-line bg-cream pb-10 pt-16">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
+          <div className="md:col-span-5">
+            <Logo />
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-muted">
+              Research-led private fund management for Indian investors, with
+              ₹1 crore in assets under management.
+            </p>
+            <p className="mt-4 max-w-sm text-xs leading-relaxed text-ink-muted">
               123 Placeholder Marg, Bandra Kurla Complex, Mumbai, Maharashtra
               400051. This website is a template and does not represent an
               actual SEBI-registered entity.
             </p>
           </div>
 
-          <div className="text-xs leading-relaxed text-ink-muted">
-            <p className="font-medium uppercase tracking-wide text-ink">
-              Contact
-            </p>
-            <p className="mt-3">
-              <a
-                href="mailto:hello@abc-fundmanagement.example"
-                className="transition hover:text-navy"
-              >
-                hello@abc-fundmanagement.example
+          <div className="md:col-span-3">
+            <p className="eyebrow text-ink">Explore</p>
+            <ul className="mt-4 space-y-2.5 text-sm text-ink-muted">
+              {LINKS.map((link) => (
+                <li key={link.href}>
+                  <a href={link.href} className="link-underline transition-colors hover:text-navy">
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="md:col-span-4">
+            <p className="eyebrow text-ink">Contact</p>
+            <p className="mt-4 text-sm text-ink-muted">
+              <a href="mailto:hello@welzo.example" className="link-underline transition-colors hover:text-navy">
+                hello@welzo.example
               </a>
             </p>
-            <p className="mt-1.5">+91 00000 00000 (placeholder)</p>
+            <p className="mt-2 text-sm text-ink-muted">+91 00000 00000 (placeholder)</p>
+            <p className="mt-2 text-sm text-ink-muted">Mumbai, India</p>
           </div>
         </div>
 
-        <div className="mt-10 border-t border-line pt-8">
+        <div className="mt-14 border-t border-line pt-8">
           <p className="text-[11px] leading-relaxed text-ink-muted">
             <strong className="font-medium text-ink">Important:</strong> Past
             performance is not indicative of future results. All figures,
@@ -50,10 +65,15 @@ export default function Footer() {
             jurisdiction. Investing involves risk, including the possible
             loss of principal.
           </p>
-          <p className="mt-4 text-[11px] text-ink-muted">
-            © {year} ABC Fund Management. All rights reserved. Placeholder
-            entity for template purposes only.
-          </p>
+          <div className="mt-6 flex flex-col gap-2 text-[11px] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              © {year} Welzo. All rights reserved. Placeholder entity for
+              template purposes only.
+            </p>
+            <a href="#top" className="link-underline self-start transition-colors hover:text-navy sm:self-auto">
+              Back to top
+            </a>
+          </div>
         </div>
       </div>
     </footer>
