@@ -51,7 +51,7 @@ export default function Approach() {
                 <em className="italic font-light text-gold-soft">trusted</em>, not just admired.
               </h2>
               <p className="mt-6 max-w-md text-base leading-relaxed text-cream/70">
-                Welzo combines disciplined, research-led investing with
+                My Second Pay combines disciplined, research-led investing with
                 institutional-grade risk controls — built for investors who
                 expect more than the category average, and rarely settle for it.
               </p>

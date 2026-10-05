@@ -6,7 +6,7 @@ import Reveal from "./Reveal";
 
 const FAQ_ITEMS = [
   {
-    question: "How does Welzo generate its returns?",
+    question: "How does My Second Pay generate its returns?",
     answer:
       "Returns are pursued through a disciplined, research-led strategy that combines fundamental analysis with active risk controls. The illustrative figures on this page are shown to demonstrate the format of our reporting, not to represent audited results.",
   },

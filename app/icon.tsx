@@ -19,13 +19,13 @@ export default function Icon() {
       >
         <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
           <path
-            d="M6 11 L14 33 L22 17 L30 33 L38 11"
+            d="M6 33 L14 11 L22 27 L30 11 L38 33"
             stroke="#cfae6c"
             strokeWidth="3.6"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="22" cy="17" r="2.6" fill="#faf7f0" />
+          <circle cx="14" cy="11" r="2.6" fill="#faf7f0" />
         </svg>
       </div>
     ),

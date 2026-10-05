@@ -43,8 +43,8 @@ export default function Footer() {
           <div className="md:col-span-4">
             <p className="eyebrow text-ink">Contact</p>
             <p className="mt-4 text-sm text-ink-muted">
-              <a href="mailto:hello@welzo.example" className="link-underline transition-colors hover:text-navy">
-                hello@welzo.example
+              <a href="mailto:hello@mysecondpay.com" className="link-underline transition-colors hover:text-navy">
+                hello@mysecondpay.com
               </a>
             </p>
             <p className="mt-2 text-sm text-ink-muted">+91 00000 00000 (placeholder)</p>
@@ -67,7 +67,7 @@ export default function Footer() {
           </p>
           <div className="mt-6 flex flex-col gap-2 text-[11px] text-ink-muted sm:flex-row sm:items-center sm:justify-between">
             <p>
-              © {year} Welzo. All rights reserved. Placeholder entity for
+              © {year} My Second Pay. All rights reserved. Placeholder entity for
               template purposes only.
             </p>
             <a href="#top" className="link-underline self-start transition-colors hover:text-navy sm:self-auto">

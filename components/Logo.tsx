@@ -23,21 +23,21 @@ export default function Logo({ tone = "navy", className = "", markSize = 34 }: L
           fill="none"
         >
           <path
-            d="M6 11 L14 33 L22 17 L30 33 L38 11"
+            d="M6 33 L14 11 L22 27 L30 11 L38 33"
             stroke={isCream ? "#0e2138" : "#cfae6c"}
             strokeWidth="3.6"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="22" cy="17" r="2.6" fill={isCream ? "#a9832f" : "#faf7f0"} />
+          <circle cx="14" cy="11" r="2.6" fill={isCream ? "#a9832f" : "#faf7f0"} />
         </svg>
       </span>
       <span
-        className={`font-display text-[1.35rem] font-medium leading-none tracking-tight ${
+        className={`whitespace-nowrap font-display text-[1.05rem] font-medium leading-none tracking-tight sm:text-[1.2rem] ${
           isCream ? "text-cream" : "text-navy"
         }`}
       >
-        Welzo
+        My Second Pay
       </span>
     </span>
   );

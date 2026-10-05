@@ -95,7 +95,7 @@ export default function HeroVisual() {
 
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-4 text-[11px] text-ink-muted">
           <span className="flex items-center gap-1.5">
-            <span className="h-2 w-2 rounded-full bg-gold" /> Welzo (illustrative)
+            <span className="h-2 w-2 rounded-full bg-gold" /> My Second Pay (illustrative)
           </span>
           <span className="flex items-center gap-1.5">
             <span className="h-[2px] w-3 rounded-full bg-navy-soft/45" /> Category average (illustrative)

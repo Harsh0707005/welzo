@@ -115,7 +115,7 @@ export default function InterestModal() {
               </div>
               <h2 className="font-display text-3xl text-navy">Thank you</h2>
               <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-                We’ve received your interest and a member of the Welzo investor
+                We’ve received your interest and a member of the My Second Pay investor
                 relations team will be in touch shortly.
               </p>
               <button type="button" onClick={close} className="btn btn-outline-navy mt-8 px-7 py-3">
@@ -124,7 +124,7 @@ export default function InterestModal() {
             </div>
           ) : (
             <>
-              <p className="eyebrow text-gold">Welzo · Investor relations</p>
+              <p className="eyebrow text-gold">My Second Pay · Investor relations</p>
               <h2 id="interest-modal-title" className="mt-3 font-display text-3xl leading-tight text-navy">
                 Show your interest
               </h2>

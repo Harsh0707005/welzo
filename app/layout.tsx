@@ -17,19 +17,21 @@ const inter = Inter({
   display: "swap",
 });
 
-const TITLE = "Welzo | Disciplined Capital, Compounded with Conviction";
+const TITLE = "My Second Pay | Disciplined Capital, Compounded with Conviction";
 const DESCRIPTION =
-  "Welzo is a research-led private fund manager for Indian investors, with ₹1 crore in assets under management and institutional-grade risk controls. Illustrative performance shown — past performance is not indicative of future results.";
+  "My Second Pay is a research-led private fund manager for Indian investors, with ₹1 crore in assets under management and institutional-grade risk controls. Illustrative performance shown — past performance is not indicative of future results.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://mysecondpay.com"),
   title: TITLE,
   description: DESCRIPTION,
-  applicationName: "Welzo",
-  keywords: ["Welzo", "fund management", "India", "private fund", "AUM", "investing"],
+  applicationName: "My Second Pay",
+  keywords: ["My Second Pay", "fund management", "India", "private fund", "AUM", "investing"],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    siteName: "Welzo",
+    siteName: "My Second Pay",
+    url: "https://mysecondpay.com",
     type: "website",
     locale: "en_IN",
   },

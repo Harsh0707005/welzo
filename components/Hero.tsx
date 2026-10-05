@@ -33,7 +33,7 @@ export default function Hero() {
 
             <Reveal delayMs={180}>
               <p className="mt-7 max-w-lg text-base leading-relaxed text-ink-muted sm:text-lg">
-                Welzo is a research-led private fund manager for investors who
+                My Second Pay is a research-led private fund manager for investors who
                 expect more than the category average. We pair rigorous
                 fundamental analysis with institutional-grade risk controls, and
                 report on both in plain language.

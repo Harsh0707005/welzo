@@ -26,7 +26,7 @@ export default function Performance() {
                 ₹1 crore under management, stewarded with institutional discipline.
               </h2>
               <p className="mt-6 max-w-md text-base leading-relaxed text-ink-muted">
-                Every rupee entrusted to Welzo is governed by a written mandate,
+                Every rupee entrusted to My Second Pay is governed by a written mandate,
                 sized against defined exposure limits and reported on without
                 jargon. Scale is a consequence of that discipline, never a
                 substitute for it.
@@ -90,7 +90,7 @@ export default function Performance() {
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] text-ink-muted">
                 <span className="flex items-center gap-2">
                   <span className="h-2.5 w-5 rounded-full bg-gradient-to-r from-gold to-gold-soft" />
-                  Welzo (illustrative)
+                  My Second Pay (illustrative)
                 </span>
                 <span className="flex items-center gap-2">
                   <span className="h-1.5 w-5 rounded-full bg-navy-soft/45" />

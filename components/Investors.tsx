@@ -87,7 +87,7 @@ export default function Investors() {
                   “Clarity is treated as a deliverable, not an afterthought.”
                 </p>
                 <footer className="mt-4 text-xs uppercase tracking-[0.18em] text-ink-muted">
-                  The Welzo investment mandate
+                  The My Second Pay investment mandate
                 </footer>
               </blockquote>
             </Reveal>
