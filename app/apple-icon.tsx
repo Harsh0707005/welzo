@@ -1,8 +1,10 @@
 import { ImageResponse } from "next/og";
+import { LEAF_PATH, MARK_ROWS } from "@/components/brand/Logo";
 
 export const size = { width: 180, height: 180 };
 export const contentType = "image/png";
 
+// Full-bleed square: iOS applies its own rounded mask.
 export default function AppleIcon() {
   return new ImageResponse(
     (
@@ -13,18 +15,16 @@ export default function AppleIcon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#0e2138",
+          background: "#063b2d",
         }}
       >
-        <svg width="124" height="124" viewBox="0 0 44 44" fill="none">
-          <path
-            d="M6 33 L14 11 L22 27 L30 11 L38 33"
-            stroke="#cfae6c"
-            strokeWidth="3.6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <circle cx="14" cy="11" r="2.6" fill="#faf7f0" />
+        <svg width="132" height="132" viewBox="0 0 100 100">
+          {MARK_ROWS.flatMap(([cy, xs, opacity]) =>
+            xs.map((cx) => (
+              <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="7.2" fill="#34c98a" opacity={opacity} />
+            ))
+          )}
+          <path d={LEAF_PATH} fill="#c8f25a" />
         </svg>
       </div>
     ),
